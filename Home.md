@@ -1,4 +1,4 @@
-Welcome to the CS690-FinalProject wiki!
+Welcome to the CS690-FinalProject (Expense Tracker) wiki!
 
 # Business Requirement
 
@@ -38,3 +38,39 @@ Welcome to the CS690-FinalProject wiki!
 * [[NFR4]](https://github.com/gamebr8ker/CS690-FinalProject/issues/14) [Security] Stores no personal / sensitive data
 
 * [[NFR5]](https://github.com/gamebr8ker/CS690-FinalProject/issues/15) [Interoperability] Store app data in common / accessible format(s)
+
+
+
+
+
+# Constraints (Project Level)
+    1. Application (including User Interface) must be designed as a Console Project using Dotnet Version 8.
+    2. Data storage will be limited to individual, common-format files rather than a dedicated database due to complexity limitations.
+
+
+
+
+
+# Project Scenario
+(Original / Full-Text)
+***Scenario: A Day in the Life of Daniel***
+
+**Morning**
+
+Daniel buys his usual morning coffee and breakfast, tapping his card without thinking much about the cost. As he walks to work, he wonders, “How much have I spent on coffee this month?” He knows it’s probably more than he intended, but he hasn’t been keeping track.
+
+**Late Morning**
+
+At his desk, Daniel checks his bank balance and notices a lower amount than expected. “What did I spend so much on?” he thinks, scrolling through his transactions. He sees several small purchases that added up quickly but wishes he had a clearer breakdown of where his money was going.
+
+**Lunch**
+
+During lunch, Daniel chats with his friend Emma, who tells him she uses a budgeting system to manage her finances. “I categorize my spending and set limits,” she says. Daniel likes the idea but feels overwhelmed by spreadsheets and numbers.
+
+**Afternoon**
+
+Later in the day, Daniel remembers a bill that’s due next week. “I need to make sure I have enough left over for rent and utilities,” he thinks, realizing he doesn’t have a clear way to track upcoming payments.
+
+**Evening**
+
+As Daniel reflects on his financial habits, he realizes he wants to be more intentional with his spending. “If I had a tool to track expenses, set budgets, and get reminders for upcoming bills, I’d feel more in control,” he resolves.
