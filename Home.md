@@ -4,6 +4,9 @@ Welcome to the CS690-FinalProject (Expense Tracker) wiki!
 
 * Create a program that helps to improve control over spending.
 
+<br/>
+<br/>
+<br/>
 
 # Use Cases
 
@@ -39,17 +42,22 @@ Welcome to the CS690-FinalProject (Expense Tracker) wiki!
 
 * [[NFR5]](https://github.com/gamebr8ker/CS690-FinalProject/issues/15) [Interoperability] Store app data in common / accessible format(s)
 
-
-
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 # Constraints (Project Level)
-    1. Application (including User Interface) must be designed as a Console Project using Dotnet Version 8.
-    2. Data storage will be limited to individual, common-format files rather than a dedicated database due to complexity limitations.
+    
+1. Application (including User Interface) must be designed as a Console Project using Dotnet Version 8.
+2. Data storage will be limited to individual, common-format files rather than a dedicated database due to complexity limitations.
 
-
-
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 # Project Scenario
 (Original / Full-Text)
