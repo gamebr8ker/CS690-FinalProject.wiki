@@ -1,16 +1,19 @@
-* __Home Screen__ Select mode:
+* ## __Home Screen__ Select mode:
     <br> _Create / Edit Expenses_
     <br> _Create / Edit Expense Categories_
     <br> _Create / Edit Notifications_
     <br> _Performance_
 
 <br>
+<br>
 
-* __Create / Edit Expenses__
+* ## __Create / Edit Expenses__
     * Select mode:
         <br> _Create New_
         <br> _Edit_
         <br> _Home_
+
+
     * Create New
         * Enter Loop: Loop_NewExpense
           * Enter Description
@@ -28,7 +31,7 @@
           * App displays list of expenses
           * Enter id of expense to edit
           * Enter Loop: Loop_EditExpense_Selected
-            * Select field to edit (Description, Date, Amount, or Category)
+            * Select field to edit (Description, Date, Amount, or Category), or `delete` to delete the notification
             * Enter new value for selected field
             * Save Data
             * App displays list of fields for the selected expense again
@@ -38,12 +41,16 @@
           * Enter different id of expense to edit, or `end` to exit _Loop_EditExpense_
             * `end` stops the loop. Returns to top of _Create / Edit Expenses_ mode
 
+
     * Home
         * Returns to _Home Screen_
 
----
 
-* __Create / Edit Expense Categories__
+<br>
+<br>
+
+
+* ## __Create / Edit Expense Categories__
     * Select mode:
         <br> _Create New_
         <br> _Edit_
@@ -63,7 +70,7 @@
           * App displays list of Expense Categories
           * Enter id of Category to edit
           * Enter Loop: Loop_EditExpCategory_Selected
-            * Select field to edit (Name, Budget Amount, Enabled)
+            * Select field to edit (Name, Budget Amount, Enabled), or `delete` to delete the notification
             * Enter new value for selected field
             * Save Data
             * App displays list of fields for the selected expense again
@@ -75,3 +82,51 @@
 
     * Home
         * Returns to _Home Screen_
+
+
+<br>
+<br>
+
+
+* ## __Create / Edit Notifications__
+    * Select mode: 
+        <br> _Bill Notification_
+        <br> _Budget Notification_
+    
+
+    * Bill Notification
+        * Select mode:
+            <br> _Create New_
+            <br> _Edit_
+            <br> _Home_
+        
+
+        * Create New
+            * Enter Loop: Loop_NewBillNotification
+              * Enter Description
+              * Enter Due Day: 15
+              * Amount
+              * Save Data
+              * Enter `end` or `continue`
+                * `end` stops the loop. Returns to top of _Bill Notification_ mode
+                * `continue` returns to the top of the _Loop_NewBillNotification_ loop
+
+
+        * Edit
+            * Enter Loop: Loop_EditBillNotification
+              * App displays list of Bill Notifications (includes Enabled and Disabled Notifications)
+              * Enter id of Bill Notification to edit
+              * Enter Loop: Loop_EditBillNotification_Selected
+                * Select field to edit (Name, Budget Amount, Enabled), or `delete` to delete the notification
+                * Enter new value for selected field
+                * Save Data
+                * App displays list of fields for the selected Bill Notification again
+                * Select different field to edit, or `end` to exit _Loop_EditBillNotification_Selected_
+                  * `end` returns to the top of _Loop_EditBillNotification_
+
+              * Enter different id of Bill Notification to edit, or `end` to exit _Loop_EditBillNotification_
+                * `end` stops the loop. Returns to top of _Create / Edit Notifications_ mode
+
+
+        * Home
+            * Returns to _Home Screen_
