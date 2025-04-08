@@ -170,3 +170,23 @@
 
         * Home
             * Returns to _Home Screen_
+
+
+<br>
+<br>
+
+
+* ## __Performance__
+    * Enter Loop: Loop_ReviewPerformance
+        * App displays Year to date (YTD) Expense and Budget info for all categories by default.
+        * Select: _Filter Date_, _Filter Category_, _Home_
+        * Filter Date:
+            * Select either: YTD, Last 3 months, Last 6 Months, Last 12 Months, All
+            * App returns to top of _Loop_ReviewPerformance_ with selected date filter in place.
+
+        * Filter Category:
+            * Select a single category or "All"
+            * App returns to top of _Loop_ReviewPerformance_ with selected category filter in place.
+
+        * Home:
+            * Returns to _Home Screen_
