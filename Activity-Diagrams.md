@@ -1,7 +1,7 @@
 # Create / Edit Expenses
 <br>
 
-![Project_Activity Diagram_CreateExpense_BSnyder](https://github.com/user-attachments/assets/d9ebf3d5-5be6-4f47-a947-ddc75a39450c)
+![Project_Activity Diagram_CreateExpense_BSnyder](https://github.com/user-attachments/assets/5971d0fb-7e3f-463c-ab1b-5c2983d637c9)
 
 
 <br>
@@ -11,7 +11,7 @@
 # Create / Edit Expense Categories
 <br>
 
-![Project_Activity Diagram_CreateECategories_BSnyder](https://github.com/user-attachments/assets/feac06a7-744c-47a2-8961-8d575c9f1b7d)
+![Project_Activity Diagram_CreateECategories_BSnyder](https://github.com/user-attachments/assets/ba4cc888-0250-4e44-8e86-54851ec98505)
 
 
 <br>
@@ -22,6 +22,16 @@
 <br>
 
 ![Project_Activity Diagram_CreateBudget_BSnyder](https://github.com/user-attachments/assets/458366b7-494e-4290-ba09-b5619e0b189a)
+
+
+<br>
+<br>
+<br>
+
+# Create / Edit Bill & Budget Notifications
+<br>
+
+![Project_Activity Diagram_CreateNotifications_BSnyder](https://github.com/user-attachments/assets/b48c23fe-ba73-448a-be33-61e8dbb1cd21)
 
 
 <br>
