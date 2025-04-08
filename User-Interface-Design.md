@@ -130,3 +130,43 @@
 
         * Home
             * Returns to _Home Screen_
+
+
+
+
+    * Budget Notification
+        * Select mode:
+            <br> _Create New_
+            <br> _Edit_
+            <br> _Home_
+        
+
+        * Create New
+            * Enter Loop: Loop_NewBudgetNotification
+              * Enter Threshold Day: 15
+              * Enter Threshold Percent: 75.0
+              * Enter Expense Category
+              * Save Data
+              * Enter `end` or `continue`
+                * `end` stops the loop. Returns to top of _Budget Notification_ mode
+                * `continue` returns to the top of the _Loop_NewBudgetNotification_ loop
+
+
+        * Edit
+            * Enter Loop: Loop_EditBudgetNotification
+              * App displays list of Budget Notifications (includes Enabled and Disabled Notifications)
+              * Enter id of Budget Notification to edit
+              * Enter Loop: Loop_EditBudgetNotification_Selected
+                * Select field to edit (Threshold Day, Threshold Percent, Expense Category, Enabled, Visible), or `delete` to delete the notification
+                * Enter new value for selected field
+                * Save Data
+                * App displays list of fields for the selected Budget Notification again
+                * Select different field to edit, or `end` to exit _Loop_EditBudgetNotification_Selected_
+                  * `end` returns to the top of _Loop_EditBudgetNotification_
+
+              * Enter different id of Budget Notification to edit, or `end` to exit _Loop_EditBudgetNotification_
+                * `end` stops the loop. Returns to top of _Create / Edit Notifications_ mode
+
+
+        * Home
+            * Returns to _Home Screen_
