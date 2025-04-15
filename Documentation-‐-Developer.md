@@ -35,7 +35,7 @@ How to replicate the development environment for this project.
 <br>
 
 # Making a Release
-* From Solution Directory:
+* From Project Directory (.../ExpenseTracker/ExpenseTrackerApp):
     * `dotnet publish`
     * Navigate to /bin/release
     * Copy any relevant / necessary data files to /bin/release as well.
