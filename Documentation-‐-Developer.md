@@ -1,14 +1,14 @@
 How to replicate the development environment for this project.
 
 # SDKs & Tools
-* Install .NET SDK Version 8
+* Install .NET SDK Version 8 [.NET v8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.408-windows-x64-installer)
 * Install Git [GIT](https://git-scm.com/)
 * C# Libraries used include: Spectre Console
 
 <br>
 
 # Clone the Repository to Lcoal
-* Clone via: `git clone <url>`
+* Clone via: `git clone https://github.com/gamebr8ker/CS690-FinalProject.git`
 
 <br>
 
@@ -37,6 +37,8 @@ How to replicate the development environment for this project.
 # Making a Release
 * From Solution Directory:
     * `dotnet publish`
-    *  (anything regarding the .txt files?)
-    * Create zip file of the executables `zip -r ExpenseTracker.zip *`
+    * Navigate to /bin/release
+    * Copy any relevant / necessary data files to /bin/release as well.
+    * Create zip file of the executables (in the /release folder) via `zip -r ExpenseTracker.zip *`
     * Create a new GitHub release, with version number and notes
+    * Unzip locally, and run Terminal at the unzipped folder, running `ExpenseTrackerApp.dll`
