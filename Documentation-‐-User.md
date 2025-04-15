@@ -23,8 +23,11 @@ How to use the application.
         * You will be prompted to enter a: Expense Description, Date, Amount, and Expense Category
 
 
-    * Select _Edit_ to modify an existing expense entry
-        * Note: This feature is still under development and has not been released
+    * Select _Edit_ to modify (or delete) an existing Expense entry
+        * You will first be prompted to select an Expense entry to modify
+            * If you want to go back to a previous menu, select an Expense and then select the "Back" option.
+        * Select a property of the Expense to modify: Description, Date, Amount, Expense Category
+            * Or Select "Delete" to delete the Expense entry
 
 <br>
 
@@ -35,7 +38,10 @@ How to use the application.
 
 
     * Select _Edit_ to modify an existing Expense entry
-        * Note: This feature is still under development and has not been released
+        * You will first be prompted to select a Category to modify
+            * If you want to go back to a previous menu, select a Category and then select the "Back" option.
+        * Select a property of the Category to modify: Name, Budget Amount, Enabled
+            * Or Select "Delete" to delete the Category
 
 <br> 
 
