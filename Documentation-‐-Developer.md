@@ -3,11 +3,19 @@ How to replicate the development environment for this project.
 # SDKs & Tools
 * Install .NET SDK Version 8 [.NET v8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.408-windows-x64-installer)
 * Install Git [GIT](https://git-scm.com/)
-* C# Libraries used include: Spectre Console
+* C# Libraries used include: Spectre Console, Coverlet
+
+* Spectre Console (See [SpectreConsole.Net](https://spectreconsole.net/quick-start)
+    * Run these from the Project folder (ExpenseTrackerApp)
+    * `dotnet add package Spectre.Console`
+    * `dotnet add package Spectre.Console.Cli`
+* For verbose testing with Coverlet, first obtain Coverlet (if not installed) via:
+    * `cd ./ExpenseTrackerApp.Tests`
+    * `dotnet add package coverlet.msbuild`
 
 <br>
 
-# Clone the Repository to Lcoal
+# Clone the Repository to Local
 * Clone via: `git clone https://github.com/gamebr8ker/CS690-FinalProject.git`
 
 <br>
@@ -21,7 +29,12 @@ How to replicate the development environment for this project.
 <br>
 
 # Testing
-* Not currently implemented
+
+* Run (simple) testing from the root folder (that contains the .sln file) via:
+    * `dotnet test`
+
+* Run (verbose) testing with test coverage info from the root folder (that contains the .sln file) via:
+    * `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura`
 
 <br>
 
