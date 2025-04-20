@@ -9,6 +9,7 @@ How to replicate the development environment for this project.
     * Run these from the Project folder (ExpenseTrackerApp)
     * `dotnet add package Spectre.Console`
     * `dotnet add package Spectre.Console.Cli`
+    * Add `using Spectre.Console;` to the beginning of your code (e.g. in the _ConsoleUI.cs_ file)
 * For verbose testing with Coverlet, first obtain Coverlet (if not installed) via:
     * `cd ./ExpenseTrackerApp.Tests`
     * `dotnet add package coverlet.msbuild`
