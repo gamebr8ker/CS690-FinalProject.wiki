@@ -54,5 +54,6 @@ How to replicate the development environment for this project.
     * Navigate to /bin/release
     * Copy any relevant / necessary data files to /bin/release as well.
     * Create zip file of the executables (in the /release folder) via `zip -r ExpenseTracker.zip *`
+        * On Windows, do this via the GUI, compressing the folder to .zip.
     * Create a new GitHub release, with version number and notes
     * Unzip locally, and run Terminal at the unzipped folder, running `ExpenseTrackerApp.dll`
